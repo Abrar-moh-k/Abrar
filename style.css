@@ -160,3 +160,34 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset
 .legal-shell .legal-meta{font:10px var(--latin);letter-spacing:1px;color:var(--red);margin-bottom:32px}
 .legal-brand{display:flex;align-items:center;gap:10px;margin-bottom:38px;direction:ltr}.legal-brand img{width:38px;height:38px}.legal-brand b{font:800 14px var(--latin);letter-spacing:1px;color:var(--ink)}
 @media(max-width:600px){.legal-page{padding:24px 0}.legal-shell{padding:25px 20px}}
+
+/* Virexa motion system — subtle, premium and reduced-motion aware */
+:root{--ease-out:cubic-bezier(.2,.75,.25,1)}
+.hero-copy{animation:hero-enter .85s var(--ease-out) both}
+.hero-visual{animation:visual-enter 1s .12s var(--ease-out) both}
+.visual-orbit.orbit-one{animation:orbit-breathe 8s ease-in-out infinite}
+.visual-orbit.orbit-two{animation:orbit-rotate 46s linear infinite}
+.float-card{animation:card-drift 5.5s ease-in-out infinite}
+.card-orders{animation-delay:-1.8s}.card-network{animation-delay:-3.2s}
+.visual-core img{animation:logo-breathe 5s ease-in-out infinite}
+.status-dot,.mini-dot{animation:signal-pulse 2.2s ease-out infinite}
+.button-primary{position:relative;overflow:hidden}
+.button-primary:after{content:"";position:absolute;inset:-50% auto -50% -45%;width:30%;transform:rotate(22deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.23),transparent);transition:left .65s var(--ease-out)}
+.button-primary:hover:after{left:130%}
+.focus-card{transition:transform .35s var(--ease-out),box-shadow .35s var(--ease-out),border-color .35s}
+.focus-card:hover{transform:translateY(-7px)}
+.art-ring.ring-a{animation:orbit-breathe 7s ease-in-out infinite}
+.art-ring.ring-b{animation:orbit-rotate 55s linear infinite}
+.art-node{transition:transform .3s var(--ease-out),box-shadow .3s}
+.vision-art:hover .art-node{box-shadow:0 12px 28px rgba(116,20,33,.12)}
+@keyframes hero-enter{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@keyframes visual-enter{from{opacity:0;transform:translateY(18px) scale(.975)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes orbit-breathe{0%,100%{transform:translate(-50%,-50%) scale(1);opacity:.75}50%{transform:translate(-50%,-50%) scale(1.035);opacity:1}}
+@keyframes orbit-rotate{to{transform:translate(-50%,-50%) rotate(360deg)}}
+@keyframes card-drift{0%,100%{translate:0 0}50%{translate:0 -7px}}
+@keyframes logo-breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.035)}}
+@keyframes signal-pulse{0%{box-shadow:0 0 0 0 rgba(213,43,60,.2)}70%{box-shadow:0 0 0 8px rgba(213,43,60,0)}100%{box-shadow:0 0 0 0 rgba(213,43,60,0)}}
+.motion-ready .reveal{opacity:0;transform:translateY(22px);transition:opacity .72s var(--ease-out),transform .72s var(--ease-out);transition-delay:var(--reveal-delay,0ms)}
+.motion-ready .reveal.is-visible{opacity:1;transform:translateY(0)}
+@media(max-width:720px){.hero-copy{animation-duration:.7s}.hero-visual{animation-delay:.08s}.float-card{animation-duration:6.5s}}
+@media(prefers-reduced-motion:reduce){.hero-copy,.hero-visual,.visual-orbit,.float-card,.visual-core img,.status-dot,.mini-dot,.art-ring,.motion-ready .reveal{animation:none!important;opacity:1!important;transform:none!important;transition:none!important}}
