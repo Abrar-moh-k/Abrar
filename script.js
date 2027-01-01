@@ -1,6 +1,6 @@
 document.addEventListener("DOMContentLoaded", () => {
   const menuButton = document.querySelector(".menu-toggle");
-  const nav = document.querySelector("#primary-nav");
+  const nav = document.querySelector(".main-nav");
   if (menuButton && nav) {
     menuButton.addEventListener("click", () => {
       const open = nav.classList.toggle("is-open");
