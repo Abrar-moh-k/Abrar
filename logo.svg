@@ -1,1 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title"><title id="title">Virexa Lab symbol</title><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8b1d2d"/><stop offset="1" stop-color="#5b0e1b"/></linearGradient></defs><rect width="512" height="512" rx="96" fill="#101010"/><rect x="18" y="18" width="476" height="476" rx="82" fill="url(#g)" stroke="#d52b3c" stroke-opacity=".65" stroke-width="2"/><path d="M104 116h78l75 185 75-185h76L285 397h-56z" fill="#fff"/><path d="M256 301l39-96 39 96-39 96z" fill="#d52b3c" opacity=".96"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+<title id="title">Virexa Lab — Brand Mark</title><desc id="desc">A crisp geometric V mark in deep burgundy and vibrant red on a warm white background.</desc>
+<defs>
+ <linearGradient id="v" x1="80" y1="80" x2="420" y2="430" gradientUnits="userSpaceOnUse"><stop stop-color="#D52B3C"/><stop offset=".55" stop-color="#A51E31"/><stop offset="1" stop-color="#741421"/></linearGradient>
+ <linearGradient id="accent" x1="260" y1="200" x2="390" y2="390" gradientUnits="userSpaceOnUse"><stop stop-color="#F06A75"/><stop offset="1" stop-color="#D52B3C"/></linearGradient>
+</defs>
+<rect x="12" y="12" width="488" height="488" rx="112" fill="#FFF" />
+<path d="M83 112h91l82 211 82-211h91L292 404h-72z" fill="url(#v)"/>
+<path d="M256 323l44-112 44 112-44 81z" fill="url(#accent)"/>
+<path d="M83 112h91l82 211" fill="none" stroke="#F7A0A8" stroke-width="5" stroke-linecap="round" opacity=".65"/>
+</svg>
