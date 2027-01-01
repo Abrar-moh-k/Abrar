@@ -18,7 +18,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .site-header.scrolled{box-shadow:0 10px 30px rgba(16,16,16,.06)}
 .nav-wrap{display:flex;align-items:center;justify-content:space-between;height:78px;gap:24px}
 .brand{display:flex;align-items:center;gap:12px;direction:ltr}
-.brand img{width:44px;height:44px}
+.brand img{width:auto;height:48px}
 .brand-name{font-family:"Inter",sans-serif;font-weight:800;letter-spacing:2.5px;font-size:17px;color:var(--charcoal);line-height:1.15}
 .brand-name b{color:var(--dark-red)}
 .brand-name small{display:block;font-size:8px;font-weight:600;letter-spacing:3.2px;color:#9a8b8b;margin-top:2px}
@@ -68,7 +68,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .dash-head .dots i:nth-child(2){background:#e8c9c9}
 .dash-head .dots i:nth-child(3){background:#f0dddd}
 .dash-title{display:flex;align-items:center;gap:10px;font-weight:700;font-size:14px}
-.dash-title img{width:26px;height:26px}
+.dash-title img{width:auto;height:28px}
 .dash-title small{display:block;font-family:"Inter",sans-serif;font-size:9px;letter-spacing:2px;color:#b09a9a;font-weight:600}
 .dash-live{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--dark-red);font-weight:700;background:var(--soft2);padding:5px 12px;border-radius:999px}
 .dash-live i{width:7px;height:7px;border-radius:50%;background:#2e9e5b;animation:pulse 1.8s infinite}
@@ -112,7 +112,7 @@ h2 em{font-style:normal;color:var(--dark-red)}
 .about-points .ck{width:24px;height:24px;border-radius:50%;background:var(--soft2);color:var(--dark-red);display:grid;place-items:center;flex-shrink:0;margin-top:4px}
 .about-card{background:linear-gradient(160deg,var(--dark-red),#4d0c16);border-radius:26px;padding:38px;color:#fff;position:relative;overflow:hidden}
 .about-card::after{content:"V";position:absolute;bottom:-70px;inset-inline-end:-10px;font-family:"Inter",sans-serif;font-size:260px;font-weight:800;color:rgba(255,255,255,.06);line-height:1}
-.about-card img{width:54px;height:54px;margin-bottom:20px;position:relative;z-index:1}
+.about-card img{width:auto;height:72px;margin-bottom:20px;position:relative;z-index:1}
 .about-card h3{font-size:21px;margin-bottom:12px;position:relative;z-index:1}
 .about-card p{color:#e9cfcf;font-size:15px;line-height:2;position:relative;z-index:1}
 .about-card .tagline{margin-top:24px;padding-top:20px;border-top:1px solid rgba(255,255,255,.18);font-size:14px;font-weight:700;position:relative;z-index:1}
@@ -214,7 +214,7 @@ h2 em{font-style:normal;color:var(--dark-red)}
 .legal-page{min-height:100vh;background:var(--soft);padding:64px 0 80px}
 .legal-shell{max-width:820px;margin-inline:auto;background:#fff;border:1px solid var(--line);border-radius:22px;padding:52px}
 .legal-brand{display:flex;align-items:center;gap:12px;direction:ltr;margin-bottom:36px}
-.legal-brand img{width:42px;height:42px}
+.legal-brand img{width:auto;height:46px}
 .legal-brand b{font-family:"Inter",sans-serif;letter-spacing:2px;color:var(--charcoal)}
 .legal-brand b span{color:var(--dark-red)}
 .legal-back{display:inline-flex;align-items:center;gap:8px;color:var(--dark-red);font-size:13.5px;font-weight:700;margin-bottom:26px}
