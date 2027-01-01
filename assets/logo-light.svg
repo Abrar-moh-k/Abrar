@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 96" role="img" aria-labelledby="title">
+<title id="title">Virexa Lab</title>
+<path d="M10 16h20l18 38 18-38h20L58 76H38z" fill="#FFFFFF"/>
+<path d="M48 54l9-20 9 20-9 20z" fill="#D52B3C"/>
+<text x="102" y="52" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="800" letter-spacing="3" fill="#FFFFFF">VIREXA <tspan fill="#D52B3C">LAB</tspan></text>
+<text x="103" y="74" font-family="Inter,Arial,sans-serif" font-size="9" font-weight="600" letter-spacing="4" fill="#c9b8b8">COMMERCE TECHNOLOGY</text>
+</svg>
