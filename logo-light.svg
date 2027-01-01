@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+<title id="title">Virexa Lab — Light Logo</title><desc id="desc">White and soft rose Virexa V symbol for dark backgrounds.</desc>
+<defs><linearGradient id="lightV" x1="80" y1="70" x2="430" y2="430" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#F4C8CD"/></linearGradient></defs>
+<path d="M76 83h91l91 245 34 82h-72L76 83Z" fill="url(#lightV)"/>
+<path d="M345 83h91L292 410h-72l34-82L345 83Z" fill="#FFFFFF"/>
+<rect x="365" y="54" width="86" height="86" rx="25" fill="#D52B3C" stroke="#fff" stroke-width="12"/>
+<circle cx="408" cy="97" r="10" fill="#fff"/>
+</svg>
